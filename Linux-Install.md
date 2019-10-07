@@ -9,7 +9,7 @@ At the Terminal do:
 ```console
 # apt-get install mariadb-server
 ```
-Now into to mariadb database to create the database and set permissions:
+Now, into mariadb database, do to create the database and set permissions:
 
 ```console
 # mysql
