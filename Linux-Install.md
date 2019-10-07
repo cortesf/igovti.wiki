@@ -4,7 +4,7 @@
 
 Create a database
 
-On Terminal do:
+At the Terminal do:
 
 ```console
 # apt-get install mariadb-server
