@@ -1,0 +1,20 @@
+# On Linux Debian 10
+
+## DataBase
+
+Create a database
+
+On Terminal do:
+
+```console
+# apt-get install mariadb-server
+```
+Now into to mariadb database to create the database and set permissions:
+
+```console
+mysql
+CREATE DATABASE igovti;
+CREATE USER igovti@localhost IDENTIFIED BY '**change_to_your_password**';
+GRANT SELECT ON igovti TO '*'@'localhost';
+```
+
