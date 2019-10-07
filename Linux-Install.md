@@ -19,3 +19,8 @@ Now into to mariadb database to create the database and set permissions:
 > FLUSH PRIVILEGES;
 ```
 
+Finally, import database script.
+
+```console
+# mysql -u igovti -h localhost igovti -p < database.sql
+```
