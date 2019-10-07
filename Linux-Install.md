@@ -12,9 +12,9 @@ On Terminal do:
 Now into to mariadb database to create the database and set permissions:
 
 ```console
-mysql
-CREATE DATABASE igovti;
-CREATE USER igovti@localhost IDENTIFIED BY '**change_to_your_password**';
-GRANT SELECT ON igovti TO '*'@'localhost';
+# mysql
+> CREATE DATABASE igovti;
+> CREATE USER igovti@localhost IDENTIFIED BY '**change_to_your_password**';
+> GRANT SELECT ON igovti TO '*'@'localhost';
 ```
 
