@@ -16,5 +16,6 @@ Now into to mariadb database to create the database and set permissions:
 > CREATE DATABASE igovti;
 > CREATE USER igovti@localhost IDENTIFIED BY '**change_to_your_password**';
 > GRANT ALL PRIVILEGES ON igovti.* TO 'igovti'@'localhost';
+> FLUSH PRIVILEGES;
 ```
 
