@@ -7,7 +7,7 @@ Create a database
 At the Terminal do:
 
 ```console
-# apt-get install mariadb-server
+# apt-get install mariadb-server php-mysqli
 ```
 Now, into mariadb database, do to create the database and set permissions:
 
